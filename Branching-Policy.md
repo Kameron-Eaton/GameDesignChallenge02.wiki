@@ -1,0 +1,2 @@
+# Branching Policy
+Both members of the group had a branch to work in. The work was merged into the merge branch. When designing the levels, both members just submitted directly to the merge branch to avoid merge conflicts that broke the scene. 
